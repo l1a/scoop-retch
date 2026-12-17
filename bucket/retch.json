@@ -1,16 +1,16 @@
 {
-    "version": "0.37.3",
+    "version": "0.37.6",
     "description": "A fast, feature-rich system information fetcher written in Rust",
     "homepage": "https://github.com/l1a/retch",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/l1a/retch/releases/download/v0.37.3/retch-windows-x86_64.exe#/retch.exe",
-            "hash": "af2e896f90a012f21e52534357773b2aba843c508855f962807c2051cf80a848"
+            "url": "https://github.com/l1a/retch/releases/download/v0.37.6/retch-windows-x86_64.exe#/retch.exe",
+            "hash": "9ab87ceba2bfa6c8914a86a0bfda9bf96fd5a00a5f1cd914338961ffc2c04443"
         },
         "arm64": {
-            "url": "https://github.com/l1a/retch/releases/download/v0.37.3/retch-windows-arm64.exe#/retch.exe",
-            "hash": "5c76cddc2b0d99327a578a6920aa29ff9ed73a5da8d2b6f8f6c242af6340c5ff"
+            "url": "https://github.com/l1a/retch/releases/download/v0.37.6/retch-windows-arm64.exe#/retch.exe",
+            "hash": "1bc14289e11737df9201c897226804fa01f2e2bde036d0f883860c482da2e5a9"
         }
     },
     "bin": "retch.exe",
